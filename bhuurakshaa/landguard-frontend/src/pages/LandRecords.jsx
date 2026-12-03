@@ -1,6 +1,7 @@
 
 import { useState, useEffect } from "react";
 import { Search, MapPin } from "lucide-react";
+import { Link } from "react-router-dom";
 
 import api from "../service/api";
 import "./LandRecords.css";
@@ -137,14 +138,9 @@ function LandRecords() {
                   </td>
 
                   <td>
-                    <button
-                      className="location-btn"
-                      title="Location coordinates will be connected later"
-                      disabled
-                    >
-                      <MapPin size={15} />
-                      Map
-                    </button>
+                    <Link className="location-btn" to={`/parcels?plot=${encodeURIComponent(plot.id)}`}>
+                      <MapPin size={15} /> View parcel
+                    </Link>
                   </td>
                 </tr>
               ))
