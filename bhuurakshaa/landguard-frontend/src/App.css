@@ -1,0 +1,25 @@
+.app-layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  background-color: #f5f7f5;
+}
+
+.page-content {
+  padding: 35px;
+}
+
+.page-content h1 {
+  color: #145c3a;
+  margin-bottom: 10px;
+  font-size: 25px;
+}
+
+.page-content p {
+  color: #64748b;
+  font-size: 14px;
+}

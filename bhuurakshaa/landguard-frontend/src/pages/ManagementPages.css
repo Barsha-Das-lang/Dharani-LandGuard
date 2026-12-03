@@ -1,0 +1,215 @@
+.management-page {
+  width: 100%;
+}
+
+.management-heading {
+  margin-bottom: 25px;
+}
+
+.management-heading h1 {
+  color: #145c3a;
+  font-size: 24px;
+  margin-bottom: 8px;
+}
+
+.management-heading p {
+  color: #64748b;
+  font-size: 14px;
+}
+
+.management-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.management-stat {
+  background: white;
+  border: 1px solid #e2e8e2;
+  border-radius: 9px;
+  padding: 20px;
+}
+
+.management-stat svg {
+  color: #145c3a;
+  margin-bottom: 12px;
+}
+
+.management-stat p {
+  color: #64748b;
+  font-size: 13px;
+}
+
+.management-stat h2 {
+  color: #145c3a;
+  font-size: 26px;
+  margin-top: 9px;
+}
+
+.management-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.management-search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  border: 1px solid #dce5dc;
+  border-radius: 7px;
+  padding: 11px 14px;
+  width: 430px;
+  max-width: 100%;
+  color: #64748b;
+}
+
+.management-search input {
+  border: none;
+  outline: none;
+  width: 100%;
+  font-size: 13px;
+}
+
+.management-toolbar select,
+.management-table select {
+  padding: 9px;
+  border: 1px solid #dce5dc;
+  border-radius: 6px;
+  background: white;
+  color: #334155;
+}
+
+.management-table-wrap {
+  background: white;
+  border: 1px solid #e2e8e2;
+  border-radius: 10px;
+  overflow-x: auto;
+}
+
+.management-table {
+  width: 100%;
+  min-width: 850px;
+  border-collapse: collapse;
+}
+
+.management-table th,
+.management-table td {
+  padding: 15px 12px;
+  text-align: left;
+  border-bottom: 1px solid #e8eee8;
+  font-size: 13px;
+}
+
+.management-table th {
+  background: #f4f8f4;
+  color: #64748b;
+}
+
+.management-table td {
+  color: #334155;
+}
+
+.management-badge {
+  display: inline-block;
+  padding: 5px 9px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.management-badge.pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.management-badge.sent,
+.management-badge.resolved {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.management-badge.open {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.management-empty {
+  text-align: center !important;
+  padding: 30px !important;
+  color: #64748b !important;
+}
+
+.management-action {
+  background: #eaf4ed;
+  color: #145c3a;
+  border: none;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.management-action:hover {
+  background: #d5eadb;
+}
+
+@media (max-width: 700px) {
+  .management-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .management-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .management-search {
+    width: 100%;
+  }
+}
+.dispute-draft {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #dce5dc;
+  border-radius: 6px;
+  resize: vertical;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  line-height: 1.6;
+  color: #334155;
+}
+
+.dispute-status-label {
+  display: block;
+  margin-top: 18px;
+  margin-bottom: 8px;
+  color: #475569;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.dispute-status-select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #dce5dc;
+  border-radius: 6px;
+  background: white;
+}
+.audit-message {
+  background: #eaf4ed;
+  color: #145c3a;
+  border: 1px solid #c9e3d0;
+  padding: 13px;
+  border-radius: 7px;
+  margin-bottom: 18px;
+  font-size: 13px;
+}
+
+.audit-hash {
+  font-family: monospace;
+  color: #145c3a !important;
+}
