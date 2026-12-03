@@ -27,6 +27,7 @@ function AuditLogs() {
       <div className="management-heading">
         <div>
           <h1>Audit Logs</h1>
+          <p role="note">Sample audit data — not a verified live audit trail.</p>
           <p>Review system activities and maintain an activity history.</p>
         </div>
       </div>
